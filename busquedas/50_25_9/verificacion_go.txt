@@ -1,0 +1,19 @@
+q=9 n=50 k=25; se quiere demostrar d >= 17
+conjuntos de información disjuntos: 2, rangos: 25 25
+w=1 conjunto 0: 25 palabras, mínimo visto 25, cota inferior 3 (0s)
+w=1 conjunto 1: 25 palabras, mínimo visto 22, cota inferior 4 (0s)
+w=2 conjunto 0: 2400 palabras, mínimo visto 19, cota inferior 5 (0s)
+w=2 conjunto 1: 2400 palabras, mínimo visto 19, cota inferior 6 (0s)
+w=3 conjunto 0: 147200 palabras, mínimo visto 19, cota inferior 7 (0s)
+w=3 conjunto 1: 147200 palabras, mínimo visto 17, cota inferior 8 (0s)
+w=4 conjunto 0: 6476800 palabras, mínimo visto 17, cota inferior 9 (0s)
+w=4 conjunto 1: 6476800 palabras, mínimo visto 17, cota inferior 10 (0s)
+w=5 conjunto 0: 217620480 palabras, mínimo visto 17, cota inferior 11 (1s)
+w=5 conjunto 1: 217620480 palabras, mínimo visto 17, cota inferior 12 (1s)
+w=6 conjunto 0: 5803212800 palabras, mínimo visto 17, cota inferior 13 (16s)
+w=6 conjunto 1: 5803212800 palabras, mínimo visto 17, cota inferior 14 (32s)
+w=7 conjunto 0: 126012620800 palabras, mínimo visto 17, cota inferior 15 (357s)
+w=7 conjunto 1: 126012620800 palabras, mínimo visto 17, cota inferior 16 (687s)
+w=8 conjunto 0: 2268227174400 palabras, mínimo visto 17, cota inferior 17 (6935s)
+RESULTADO: d = 17 exacto (demostrado: ninguna palabra de peso < 17)
+COINCIDE con el valor esperado

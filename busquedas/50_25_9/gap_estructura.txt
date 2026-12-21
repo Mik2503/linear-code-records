@@ -1,0 +1,4 @@
+﻿
+longitud 50 dimension 25
+testigo: peso 17 ; pertenece al codigo: true
+invariante por desplazamiento twist: true

@@ -1,0 +1,1 @@
+peso=17 pertenece=true

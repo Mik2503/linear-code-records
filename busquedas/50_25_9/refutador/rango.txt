@@ -1,0 +1,2 @@
+filas=25 n=50 rango=25
+filas=24 n=49 rango=24

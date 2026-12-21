@@ -1,0 +1,24 @@
+matriz ctrl_43_21_9.txt: q=9 n=43 filas=21 rango=21
+conjuntos de información disjuntos: 3 con rangos [21, 21, 1]
+nivel w=1 conjunto 0 (rango 21): 21 palabras, UB=19 LB=3 (0.0s)
+nivel w=1 conjunto 1 (rango 21): 21 palabras, UB=19 LB=4 (0.0s)
+nivel w=1 conjunto 2 (rango 1): 21 palabras, UB=19 LB=4 (0.0s)
+nivel w=2 conjunto 0 (rango 21): 1680 palabras, UB=16 LB=5 (0.0s)
+nivel w=2 conjunto 1 (rango 21): 1680 palabras, UB=16 LB=6 (0.0s)
+nivel w=2 conjunto 2 (rango 1): 1680 palabras, UB=16 LB=6 (0.0s)
+nivel w=3 conjunto 0 (rango 21): 85120 palabras, UB=16 LB=7 (0.0s)
+nivel w=3 conjunto 1 (rango 21): 85120 palabras, UB=16 LB=8 (0.0s)
+nivel w=3 conjunto 2 (rango 1): 85120 palabras, UB=16 LB=8 (0.0s)
+nivel w=4 conjunto 0 (rango 21): 3064320 palabras, UB=16 LB=9 (0.0s)
+nivel w=4 conjunto 1 (rango 21): 3064320 palabras, UB=16 LB=10 (0.0s)
+nivel w=4 conjunto 2 (rango 1): 3064320 palabras, UB=16 LB=10 (0.0s)
+nivel w=5 conjunto 0 (rango 21): 83349504 palabras, UB=16 LB=11 (0.1s)
+nivel w=5 conjunto 1 (rango 21): 83349504 palabras, UB=16 LB=12 (0.1s)
+nivel w=5 conjunto 2 (rango 1): 83349504 palabras, UB=16 LB=12 (0.2s)
+nivel w=6 conjunto 0 (rango 21): 1778122752 palabras, UB=16 LB=13 (1.6s)
+nivel w=6 conjunto 1 (rango 21): 1778122752 palabras, UB=16 LB=14 (3.1s)
+nivel w=6 conjunto 2 (rango 1): 1778122752 palabras, UB=16 LB=14 (4.4s)
+nivel w=7 conjunto 0 (rango 21): 30482104320 palabras, UB=16 LB=15 (28.8s)
+nivel w=7 conjunto 1 (rango 21): 30482104320 palabras, UB=16 LB=16 (52.7s)
+RESULTADO: [43,21,16]_9 exacto=true (52.7s); palabra de peso 16 en el código: true
+palabra testigo: 0 0 0 0 1 5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5 5 2 0 1 0 5 8 7 0 0 1 3 4 0 0 0 3 1 1 5 0

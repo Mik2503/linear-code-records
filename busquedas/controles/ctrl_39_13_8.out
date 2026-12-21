@@ -1,0 +1,21 @@
+matriz ctrl_39_13_8.txt: q=8 n=39 filas=13 rango=13
+conjuntos de información disjuntos: 3 con rangos [13, 13, 13]
+nivel w=1 conjunto 0 (rango 13): 13 palabras, UB=21 LB=4 (0.0s)
+nivel w=1 conjunto 1 (rango 13): 13 palabras, UB=21 LB=5 (0.0s)
+nivel w=1 conjunto 2 (rango 13): 13 palabras, UB=21 LB=6 (0.0s)
+nivel w=2 conjunto 0 (rango 13): 546 palabras, UB=20 LB=7 (0.0s)
+nivel w=2 conjunto 1 (rango 13): 546 palabras, UB=20 LB=8 (0.0s)
+nivel w=2 conjunto 2 (rango 13): 546 palabras, UB=20 LB=9 (0.0s)
+nivel w=3 conjunto 0 (rango 13): 14014 palabras, UB=20 LB=10 (0.0s)
+nivel w=3 conjunto 1 (rango 13): 14014 palabras, UB=20 LB=11 (0.0s)
+nivel w=3 conjunto 2 (rango 13): 14014 palabras, UB=20 LB=12 (0.0s)
+nivel w=4 conjunto 0 (rango 13): 245245 palabras, UB=20 LB=13 (0.0s)
+nivel w=4 conjunto 1 (rango 13): 245245 palabras, UB=20 LB=14 (0.0s)
+nivel w=4 conjunto 2 (rango 13): 245245 palabras, UB=20 LB=15 (0.0s)
+nivel w=5 conjunto 0 (rango 13): 3090087 palabras, UB=20 LB=16 (0.0s)
+nivel w=5 conjunto 1 (rango 13): 3090087 palabras, UB=20 LB=17 (0.0s)
+nivel w=5 conjunto 2 (rango 13): 3090087 palabras, UB=20 LB=18 (0.0s)
+nivel w=6 conjunto 0 (rango 13): 28840812 palabras, UB=20 LB=19 (0.0s)
+nivel w=6 conjunto 1 (rango 13): 28840812 palabras, UB=20 LB=20 (0.0s)
+RESULTADO: [39,13,20]_8 exacto=true (0.0s); palabra de peso 20 en el código: true
+palabra testigo: 0 0 0 0 1 1 0 0 0 0 0 0 0 0 6 2 7 0 2 4 5 4 6 6 6 4 5 4 2 0 7 2 6 0 0 0 0 0 5

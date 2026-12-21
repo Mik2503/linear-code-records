@@ -1,0 +1,21 @@
+matriz ../matriz_50_25_17.txt : filas=25 n=50 rango=25
+conjunto de información 0: columnas (base 1) [1, 4, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 23, 24, 28, 33, 39, 40, 41, 42, 43, 44]
+conjunto de información 1: columnas (base 1) [2, 3, 5, 6, 12, 21, 22, 25, 26, 27, 29, 30, 31, 32, 34, 35, 36, 37, 38, 45, 46, 47, 48, 49, 50]
+semilla 2026: 2 conjuntos de información disjuntos; columnas sobrantes 0
+w=1 conjunto 0: 25 combinaciones, UB=21 LB=3 (0.0s)
+w=1 conjunto 1: 25 combinaciones, UB=21 LB=4 (0.0s)
+w=2 conjunto 0: 2400 combinaciones, UB=18 LB=5 (0.0s)
+w=2 conjunto 1: 2400 combinaciones, UB=17 LB=6 (0.0s)
+w=3 conjunto 0: 147200 combinaciones, UB=17 LB=7 (0.0s)
+w=3 conjunto 1: 147200 combinaciones, UB=17 LB=8 (0.0s)
+w=4 conjunto 0: 6476800 combinaciones, UB=17 LB=9 (0.0s)
+w=4 conjunto 1: 6476800 combinaciones, UB=17 LB=10 (0.0s)
+w=5 conjunto 0: 217620480 combinaciones, UB=17 LB=11 (0.1s)
+w=5 conjunto 1: 217620480 combinaciones, UB=17 LB=12 (0.1s)
+w=6 conjunto 0: 5803212800 combinaciones, UB=17 LB=13 (1.6s)
+w=6 conjunto 1: 5803212800 combinaciones, UB=17 LB=14 (3.1s)
+w=7 conjunto 0: 126012620800 combinaciones, UB=17 LB=15 (40.7s)
+w=7 conjunto 1: 126012620800 combinaciones, UB=17 LB=16 (74.5s)
+w=8 conjunto 0: 2268227174400 combinaciones, UB=17 LB=17 (712.9s)
+RESULTADO: d=17 (exacto), 712.9s
+testigo (peso 17, pertenece=true): 7 0 0 0 0 0 0 7 4 6 6 0 5 0 7 0 0 0 5 6 0 1 0 0 0 0 0 0 0 2 0 0 3 0 0 0 0 0 1 4 2 3 7 0 0 0 0 0 0 0

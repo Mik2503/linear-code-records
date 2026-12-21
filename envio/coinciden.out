@@ -1,0 +1,4 @@
+OK: magma 50x25 vs matriz_50_25_17.txt
+OK: magma 49x24 vs matriz_49_24_17.txt
+OK: gap 50x25 vs matriz_50_25_17.txt
+RESULTADO: todas las matrices coinciden entrada a entrada con los ficheros originales.

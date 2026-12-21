@@ -1,0 +1,6 @@
+=== Prueba GAP + GUAVA ===
+Version de GAP: 4.16.1
+LoadPackage("guava") -> true
+Version de GUAVA cargada: 3.21
+MinimumDistance(BinaryGolayCode()) = 7 (esperado 7)
+MinimumDistance(HammingCode(3, GF(2))) = 3 (esperado 3)

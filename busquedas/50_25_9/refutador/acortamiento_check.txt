@@ -1,0 +1,1 @@
+IDENTICA: matriz_49_24_17.txt = acortamiento en coord 1 (filas 2..25, sin columna 1)

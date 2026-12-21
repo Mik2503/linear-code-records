@@ -1,0 +1,4 @@
+== búsqueda q=8 celda [50,25] (QT l=2 m=25 gdeg=0 ext=0 punct=0 short=0) lambda=all tabla 16-23 objetivo d>=17 guardar d>=17 hilos=10 criba iters=20 p=3 minutos=10 semilla=1
+[300s] probados 3359061
+[600s] probados 6739111
+FIN [600s] probados 6739111 ; guardados (UB>=17) 0 ; mejor UB(criba) visto 16 (cota tabla 16) ; histograma (la criba se corta al bajar de 17) 5:200 10:3738 11:52 12:835 13:10067 14:104402 15:860880 16:5758937

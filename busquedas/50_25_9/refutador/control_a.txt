@@ -1,0 +1,22 @@
+RS [9,3] esperado d=7 exhaustivo=7 bz(semillas 1..3)=[7, 7, 7] -> OK
+RS [9,4] esperado d=6 exhaustivo=6 bz(semillas 1..3)=[6, 6, 6] -> OK
+RS [9,5] esperado d=5 exhaustivo=5 bz(semillas 1..3)=[5, 5, 5] -> OK
+aleatorio [14,5] exhaustivo=7 bz7=7 bz99=7 testigo_ok=true -> OK
+aleatorio [14,5] exhaustivo=6 bz7=6 bz99=6 testigo_ok=true -> OK
+aleatorio [14,5] exhaustivo=7 bz7=7 bz99=7 testigo_ok=true -> OK
+aleatorio [16,6] exhaustivo=8 bz7=8 bz99=8 testigo_ok=true -> OK
+aleatorio [16,6] exhaustivo=8 bz7=8 bz99=8 testigo_ok=true -> OK
+aleatorio [16,6] exhaustivo=7 bz7=7 bz99=7 testigo_ok=true -> OK
+aleatorio [20,6] exhaustivo=11 bz7=11 bz99=11 testigo_ok=true -> OK
+aleatorio [20,6] exhaustivo=9 bz7=9 bz99=9 testigo_ok=true -> OK
+aleatorio [20,6] exhaustivo=10 bz7=10 bz99=10 testigo_ok=true -> OK
+aleatorio [18,7] exhaustivo=5 bz7=5 bz99=5 testigo_ok=true -> OK
+aleatorio [18,7] exhaustivo=8 bz7=8 bz99=8 testigo_ok=true -> OK
+aleatorio [18,7] exhaustivo=7 bz7=7 bz99=7 testigo_ok=true -> OK
+aleatorio [30,6] exhaustivo=18 bz7=18 bz99=18 testigo_ok=true -> OK
+aleatorio [30,6] exhaustivo=18 bz7=18 bz99=18 testigo_ok=true -> OK
+aleatorio [30,6] exhaustivo=16 bz7=16 bz99=16 testigo_ok=true -> OK
+aleatorio [24,8] exhaustivo=11 bz7=11 bz99=11 testigo_ok=true -> OK
+aleatorio [24,8] exhaustivo=11 bz7=11 bz99=11 testigo_ok=true -> OK
+aleatorio [24,8] exhaustivo=12 bz7=12 bz99=12 testigo_ok=true -> OK
+CONTROLES: TODOS OK

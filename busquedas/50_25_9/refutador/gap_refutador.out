@@ -1,0 +1,11 @@
+﻿
+x^2+x+2 irreducible sobre GF(3): true
+raices en GF(9): 2
+raiz Z(3^2)^5: rango G50 = 25 ; rango G49 = 24
+  testigo peso 17 pertenece (rango no sube): true
+  dim acortado = 24 ; mismo espacio que G49: true
+  GUAVA: longitud 50 dimension 25
+raiz Z(3^2)^7: rango G50 = 25 ; rango G49 = 24
+  testigo peso 17 pertenece (rango no sube): true
+  dim acortado = 24 ; mismo espacio que G49: true
+  GUAVA: longitud 50 dimension 25
